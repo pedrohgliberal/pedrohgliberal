@@ -1,4 +1,4 @@
-<a href="https://pedrohgliberal.github.io"><img alt="Pedro Liberal: projects, tools and experiments" src="assets/v3/header.svg" width="100%"></a>
+<a href="https://pedrohgliberal.github.io"><img alt="Pedro Liberal: projects, tools and experiments" src="assets/v4/header.svg" width="100%"></a>
 
 <p align="center">
   <a href="https://pedrohgliberal.github.io"><img alt="Website" src="https://img.shields.io/badge/pedrohgliberal.github.io-12151e?style=flat-square&color=12151e&labelColor=12151e&logoColor=a78bfa&logo=googlechrome"></a>
@@ -6,11 +6,11 @@
 </p>
 
 <p>
-<a href="https://github.com/pedrohgliberal/alpi"><img alt="alpi" src="assets/v3/alpi.svg" width="49%"></a>
-<a href="https://github.com/pedrohgliberal/linux-scripts"><img alt="linux-scripts" src="assets/v3/linux-scripts.svg" width="49%"></a>
+<a href="https://github.com/pedrohgliberal/alpi"><img alt="alpi" src="assets/v4/alpi.svg" width="49%"></a>
+<a href="https://github.com/pedrohgliberal/linux-scripts"><img alt="linux-scripts" src="assets/v4/linux-scripts.svg" width="49%"></a>
 </p>
 <p>
-<a href="https://github.com/pedrohgliberal/pedrohgliberal.github.io"><img alt="pedrohgliberal.github.io" src="assets/v3/pedrohgliberal.github.io.svg" width="49%"></a>
+<a href="https://github.com/pedrohgliberal/pedrohgliberal.github.io"><img alt="pedrohgliberal.github.io" src="assets/v4/pedrohgliberal.github.io.svg" width="49%"></a>
 </p>
 
 <details>

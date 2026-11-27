@@ -12,7 +12,7 @@ from pathlib import Path
 from textwrap import wrap
 from xml.sax.saxutils import escape
 
-VERSION = "v3"
+VERSION = "v4"
 OUT = Path(__file__).resolve().parent.parent / "assets" / VERSION
 
 BG = "#0c0e14"
@@ -96,7 +96,7 @@ def card(name, p):
 <rect x="28" y="28" width="44" height="44" rx="12" fill="url(#{gid})"/>
 <text x="50" y="58" text-anchor="middle" font-family="{MONO}" font-size="21" font-weight="700" fill="{BG}">{escape(p['glyph'])}</text>
 <text x="86" y="57" font-family="{SANS}" font-size="22" font-weight="700" letter-spacing="-.5" fill="{TEXT}">{escape(name)}</text>
-<text x="{w-28}" y="56" text-anchor="end" font-family="{SANS}" font-size="18" fill="{a1}">→</text>
+<path d="M{w-44} 50h14M{w-36} 44l6 6-6 6" fill="none" stroke="{a1}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text y="110" font-family="{SANS}" font-size="15" fill="{MUTED}">{desc}</text>
 <circle cx="34" cy="160" r="5" fill="{p['lang_color']}"/>
 <text x="46" y="165" font-family="{SANS}" font-size="13.5" fill="{MUTED}">{escape(p['lang'])}</text>

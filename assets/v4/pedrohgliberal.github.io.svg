@@ -14,7 +14,7 @@
 <rect x="28" y="28" width="44" height="44" rx="12" fill="url(#gpedrohgliberalgithubio)"/>
 <text x="50" y="58" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#0c0e14">W</text>
 <text x="86" y="57" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-.5" fill="#eef0f6">pedrohgliberal.github.io</text>
-<text x="392" y="56" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#818cf8">→</text>
+<path d="M376 50h14M384 44l6 6-6 6" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text y="110" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#9aa1b5"><tspan x="28" dy="0">My personal website, in English and</tspan><tspan x="28" dy="22">Portuguese.</tspan></text>
 <circle cx="34" cy="160" r="5" fill="#e34c26"/>
 <text x="46" y="165" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa1b5">HTML</text>
