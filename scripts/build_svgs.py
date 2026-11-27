@@ -8,7 +8,7 @@ from pathlib import Path
 from textwrap import wrap
 from xml.sax.saxutils import escape
 
-OUT = Path(__file__).resolve().parent.parent / "assets"
+OUT = Path(__file__).resolve().parent.parent / "assets" / "v2"  # bump folder to bust GitHub image caches
 
 THEMES = {
     "dark": dict(bg="#120e0b", bg2="#1a1410", surface="#211912", text="#f4ede4",

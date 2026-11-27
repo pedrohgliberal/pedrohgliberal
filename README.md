@@ -1,7 +1,7 @@
 <a href="https://pedrohgliberal.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
-    <img alt="Pedro Liberal: projects, tools and experiments" src="assets/header-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/header-dark.svg">
+    <img alt="Pedro Liberal: projects, tools and experiments" src="assets/v2/header-light.svg" width="100%">
   </picture>
 </a>
 
@@ -13,14 +13,14 @@
 ### 🐧 Linux automation & post-install
 
 <p>
-<a href="https://github.com/pedrohgliberal/alpi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-alpi-dark.svg?v=2"><img alt="alpi" src="assets/card-alpi-light.svg?v=2" width="49%"></picture></a>
-<a href="https://github.com/pedrohgliberal/linux-scripts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-linux-scripts-dark.svg?v=2"><img alt="linux-scripts" src="assets/card-linux-scripts-light.svg?v=2" width="49%"></picture></a>
+<a href="https://github.com/pedrohgliberal/alpi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-alpi-dark.svg"><img alt="alpi" src="assets/v2/card-alpi-light.svg" width="49%"></picture></a>
+<a href="https://github.com/pedrohgliberal/linux-scripts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-linux-scripts-dark.svg"><img alt="linux-scripts" src="assets/v2/card-linux-scripts-light.svg" width="49%"></picture></a>
 </p>
 
 ### 🌐 Web
 
 <p>
-<a href="https://github.com/pedrohgliberal/pedrohgliberal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pedrohgliberal.github.io-dark.svg?v=2"><img alt="pedrohgliberal.github.io" src="assets/card-pedrohgliberal.github.io-light.svg?v=2" width="49%"></picture></a>
+<a href="https://github.com/pedrohgliberal/pedrohgliberal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-pedrohgliberal.github.io-dark.svg"><img alt="pedrohgliberal.github.io" src="assets/v2/card-pedrohgliberal.github.io-light.svg" width="49%"></picture></a>
 </p>
 
 <details>
