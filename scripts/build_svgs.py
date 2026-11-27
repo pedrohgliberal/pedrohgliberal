@@ -118,7 +118,7 @@ def card(name, p, t):
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     for mode, t in THEMES.items():
         (OUT / f"header-{mode}.svg").write_text(header(t))
         for name, p in PROJECTS.items():
