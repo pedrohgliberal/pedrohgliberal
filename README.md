@@ -1,22 +1,21 @@
-<a href="https://pedrohgliberal.github.io"><img alt="Pedro Liberal: projects, tools and experiments" src="assets/v4/header.svg" width="100%"></a>
+<img alt="Pedro Liberal" src="assets/v5/banner.svg" width="100%">
 
-<p align="center">
-  <a href="https://pedrohgliberal.github.io"><img alt="Website" src="https://img.shields.io/badge/pedrohgliberal.github.io-12151e?style=flat-square&color=12151e&labelColor=12151e&logoColor=a78bfa&logo=googlechrome"></a>
-  <a href="https://www.linkedin.com/in/pedrohgliberal"><img alt="LinkedIn" src="https://img.shields.io/badge/in%2Fpedrohgliberal-12151e?style=flat-square&color=12151e&labelColor=12151e&logoColor=a78bfa&logo=linkedin"></a>
-</p>
+I build Linux automation, small tools and things for the web, from Recife, Brazil.
+Most of my day runs on Fedora, Ansible and Python.
 
 <p>
-<a href="https://github.com/pedrohgliberal/alpi"><img alt="alpi" src="assets/v4/alpi.svg" width="49%"></a>
-<a href="https://github.com/pedrohgliberal/linux-scripts"><img alt="linux-scripts" src="assets/v4/linux-scripts.svg" width="49%"></a>
-</p>
-<p>
-<a href="https://github.com/pedrohgliberal/pedrohgliberal.github.io"><img alt="pedrohgliberal.github.io" src="assets/v4/pedrohgliberal.github.io.svg" width="49%"></a>
+  <img alt="Stack: Linux, Ansible, Python, Java, Bash, HTML, CSS, JavaScript, Git, Docker" src="https://skillicons.dev/icons?i=linux,ansible,python,java,bash,html,css,js,git,docker&perline=10" height="40">
 </p>
 
-<details>
-<summary><b>Archived</b>: superseded by alpi</summary>
-<br>
+### Projects
 
-- **[afpi](https://github.com/pedrohgliberal/afpi)**: Ansible post-install for Fedora Workstation (41–44).
-- **[aapi](https://github.com/pedrohgliberal/aapi)**: the AlmaLinux 10 port of AFPI.
-</details>
+| Area | Project | About |
+| :--- | :--- | :--- |
+| Linux automation | [**alpi**](https://github.com/pedrohgliberal/alpi) | One Ansible post-install for Fedora, AlmaLinux, Ubuntu LTS and more, detected per distro. |
+| Linux | [**linux-scripts**](https://github.com/pedrohgliberal/linux-scripts) | The personal scripts I use day to day on Fedora. |
+| Web | [**pedrohgliberal.github.io**](https://github.com/pedrohgliberal/pedrohgliberal.github.io) | My personal website, in English and Portuguese. |
+| Archived | [afpi](https://github.com/pedrohgliberal/afpi) · [aapi](https://github.com/pedrohgliberal/aapi) | Fedora and AlmaLinux playbooks, now merged into alpi. |
+
+### Elsewhere
+
+[Website](https://pedrohgliberal.github.io) · [LinkedIn](https://www.linkedin.com/in/pedrohgliberal)
