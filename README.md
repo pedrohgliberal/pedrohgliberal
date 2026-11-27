@@ -1,7 +1,6 @@
-<img alt="Pedro Liberal" src="assets/v5/banner.svg" width="100%">
+# Pedro Liberal
 
-I build Linux automation, small tools and things for the web, from Recife, Brazil.
-Most of my day runs on Fedora, Ansible and Python.
+Linux automation, small tools and web. Recife, Brazil.
 
 <p>
   <img alt="Stack: Linux, Ansible, Python, Java, Bash, HTML, CSS, JavaScript, Git, Docker" src="https://skillicons.dev/icons?i=linux,ansible,python,java,bash,html,css,js,git,docker&perline=10" height="40">
