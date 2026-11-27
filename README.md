@@ -1,15 +1,13 @@
 <a href="https://pedrohgliberal.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Pedro Liberal: finding what doesn't belong in cyberspace. Researcher at CISSA/CESAR, MSc candidate at CESAR School." src="assets/header-light.svg" width="100%">
+    <img alt="Pedro Liberal: projects, tools and experiments" src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://pedrohgliberal.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-pedrohgliberal.github.io-b06d1f?style=for-the-badge&labelColor=1a1410&color=b06d1f&logoColor=f5d29c&logo=googlechrome"></a>
-  <a href="https://orcid.org/0009-0007-3945-026X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0007--3945--026X-b06d1f?style=for-the-badge&labelColor=1a1410&color=b06d1f&logoColor=f5d29c&logo=orcid"></a>
-  <a href="http://lattes.cnpq.br/6896172971821814"><img alt="Lattes" src="https://img.shields.io/badge/Lattes-CV-b06d1f?style=for-the-badge&labelColor=1a1410&color=b06d1f&logoColor=f5d29c&logo=readthedocs"></a>
-  <a href="https://www.linkedin.com/in/pedrohgliberal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-pedrohgliberal-b06d1f?style=for-the-badge&labelColor=1a1410&color=b06d1f&logoColor=f5d29c&logo=linkedin"></a>
+  <a href="https://pedrohgliberal.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-pedrohgliberal.github.io-b06d1f?style=flat-square&labelColor=1e1712&color=b06d1f&logoColor=f5d29c&logo=googlechrome"></a>
+  <a href="https://www.linkedin.com/in/pedrohgliberal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-pedrohgliberal-b06d1f?style=flat-square&labelColor=1e1712&color=b06d1f&logoColor=f5d29c&logo=linkedin"></a>
 </p>
 
 ### 🐧 Linux automation & post-install
@@ -19,7 +17,7 @@
 <a href="https://github.com/pedrohgliberal/linux-scripts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-linux-scripts-dark.svg"><img alt="linux-scripts" src="assets/card-linux-scripts-light.svg" width="49%"></picture></a>
 </p>
 
-### 🎓 Academic & web
+### 🌐 Web
 
 <p>
 <a href="https://github.com/pedrohgliberal/pedrohgliberal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pedrohgliberal.github.io-dark.svg"><img alt="pedrohgliberal.github.io" src="assets/card-pedrohgliberal.github.io-light.svg" width="49%"></picture></a>
